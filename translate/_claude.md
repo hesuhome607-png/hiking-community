@@ -46,6 +46,7 @@ Claude Code는 `.claude/rules/`에서 다음 파일을 자동으로 로드합니
 - `custom-references.md`: 사용자가 제공한 레퍼런스 분석본 활용
 - `reference-research.md`: 레퍼런스 수집과 분석본 저장
 - `interaction-libraries.md`: 인터랙션 라이브러리 설치와 보고
+- `deployment.md`: GitHub Pages로 웹 앱 배포
 
 ## 코드 규칙
 

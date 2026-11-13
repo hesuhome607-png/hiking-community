@@ -46,6 +46,7 @@ Claude Code loads these automatically from `.claude/rules/`:
 - `custom-references.md`: using a reference analysis the user provides
 - `reference-research.md`: collecting references and saving analyses
 - `interaction-libraries.md`: installing and reporting interaction libraries
+- `deployment.md`: deploying the web app with GitHub Pages
 
 ## Conventions
 
